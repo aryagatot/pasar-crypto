@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altverse Crypto - Market</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <nav class="navbar">
+        <div class="navbar-left">
+            <marquee>
+            <h2>Market</h2>
+            </marquee>
+        </div>
+    </nav>
+    <div class="sidebar">
+             <ul>
+      <li class="active"><i class="fas fa-tachometer-alt"><a href="dashboard.html"></i> Dashboard</li></a>
+            <li><i class="fas fa-chart-line" ><a href="market.html"></i> Market</li></a>
+            <li><i class="fas fa-wallet"><a href="wallet.html"></i> Wallet</li></a>
+            <li><i class="fas fa-chart-bar"><a href="statistik.html"></i> Statistik</li></a>
+            <li><i class="fas fa-cog"><a href="setting.html"></i> Setting</li></a>
+        </ul>
+    </div>
+    <main class="main-content">
+        <h2>Market Overview</h2>
+        <div class="search-filter">
+            <input type="text" id="search" placeholder="Cari Koin...">
+            <select id="sort">
+                <option value="name">Nama</option>
+                <option value="price">Harga</option>
+                <option value="change">Perubahan</option>
+            </select>
+        </div>
+        <table id="marketTable">
+            <thead>
+                <tr>
+                    <th>Koin</th>
+                    <th>Harga</th>
+                    <th>Volume 24h</th>
+                    <th>Market Cap</th>
+                    <th>Perubahan (%)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data akan diisi oleh JS -->
+            </tbody>
+        </table>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

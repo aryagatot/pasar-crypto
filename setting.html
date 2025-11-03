@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altverse Crypto - Settings</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <nav class="navbar">
+ <div class="navbar-left">
+            <marquee>
+            <h2>Setting</h2>
+            </marquee>
+        </div>
+    </nav>
+    <div class="sidebar">
+        <ul>
+   <li class="active"><i class="fas fa-tachometer-alt"><a href="dashboard.html"></i> Dashboard</li></a>
+            <li><i class="fas fa-chart-line" ><a href="market.html"></i> Market</li></a>
+            <li><i class="fas fa-wallet"><a href="wallet.html"></i> Wallet</li></a>
+            <li><i class="fas fa-chart-bar"><a href="statistik.html"></i> Statistik</li></a>
+            <li><i class="fas fa-cog"><a href="setting.html"></i> Setting</li></a>
+        </ul>
+    </div>
+    <main class="main-content">
+        <h2>Settings</h2>
+        <section class="settings-section">
+            <h3>Info Akun</h3>
+            <p>Nama: <span id="accountName">User</span></p>
+            <p>Email: <span id="accountEmail">user@example.com</span></p>
+            <button id="editAccount">Edit Akun</button>
+        </section>
+        <section class="settings-section">
+            <h3>Tema</h3>
+            <button id="toggleTheme">Toggle Dark Mode</button>
+        </section>
+        <section class="settings-section">
+            <h3>Bahasa</h3>
+            <button id="toggleLanguage">Switch to Indonesian</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

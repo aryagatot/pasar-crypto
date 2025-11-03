@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Altverse Crypto - Wallet</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <nav class="navbar">
+        <div class="navbar-left">
+            <marquee>
+            <h2>wallet</h2>
+            </marquee>
+        </div>
+    </nav>
+    <div class="sidebar">
+       <ul>
+            <li class="active"><i class="fas fa-tachometer-alt"><a href="dashboard.html"></i> Dashboard</li></a>
+            <li><i class="fas fa-chart-line" ><a href="market.html"></i> Market</li></a>
+            <li><i class="fas fa-wallet"><a href="wallet.html"></i> Wallet</li></a>
+            <li><i class="fas fa-chart-bar"><a href="statistik.html"></i> Statistik</li></a>
+            <li><i class="fas fa-chart-bar"><a href="setting.html"></i> Setting</li></a>
+        </ul>
+    </div>
+    <main class="main-content">
+        <h2>My Wallet</h2>
+        <div class="wallet-balance">
+            <h3>Saldo: <span id="balance">$5,000</span></h3>
+        </div>
+        <div class="ewallet-options">
+            <h3>Top-Up via E-Wallet</h3>
+            <button class="ewallet-btn" data-wallet="Dana"><i class="fas fa-mobile-alt"></i> Dana</button>
+            <button class="ewallet-btn" data-wallet="GoPay"><i class="fas fa-credit-card"></i> GoPay</button>
+            <button class="ewallet-btn" data-wallet="OVO"><i class="fas fa-wallet"></i> OVO</button>
+        </div>
+        <div class="transaction-history">
+            <h3>Riwayat Transaksi</h3>
+            <ul id="transactions">
+                <li>Top-Up $100 via Dana - 2023-10-01</li>
+                <li>Withdraw $50 - 2023-09-30</li>
+            </ul>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

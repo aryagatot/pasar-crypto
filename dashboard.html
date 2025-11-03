@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arya Crypto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-page">
+    <nav class="navbar">
+        <div class="navbar-left">
+            <h2>Altverse Crypto</h2>
+        </div>
+        <div class="navbar-right">
+            <img src="user1.jpg" alt="User Avatar" class="avatar">
+            <span id="username">User</span>
+            <button id="logoutBtn" class="btn-logout">Logout</button>
+        </div>
+    </nav>
+    <div class="sidebar">
+        <ul>
+   <li class="active"><i class="fas fa-tachometer-alt"><a href="dashboard.html"></i> Dashboard</li></a>
+            <li><i class="fas fa-chart-line" ><a href="market.html"></i> Market</li></a>
+            <li><i class="fas fa-wallet"><a href="wallet.html"></i> Wallet</li></a>
+            <li><i class="fas fa-chart-bar"><a href="statistik.html"></i> Statistik</li></a>
+            <li><i class="fas fa-cog"><a href="setting.html"></i> Setting</li></a>
+        </ul>
+    </div>
+    <main class="main-content">
+        <section class="stats-cards">
+            <div class="card" data-coin="Bitcoin">
+                <img src="bitcoin.webp" alt="Bitcoin">
+                <h3>Bitcoin</h3>
+                <p class="price">$45,000</p>
+                <p class="change positive">+2.5%</p>
+            </div>
+            <div class="card" data-coin="Ethereum">
+                <img src="ethereum.webp" alt="Ethereum">
+                <h3>Ethereum</h3>
+                <p class="price">$3,000</p>
+                <p class="change negative">-1.2%</p>
+            </div>
+            <div class="card" data-coin="Solana">
+                <img src="solana.webp" alt="Solana">
+                <h3>Solana</h3>
+                <p class="price">$150</p>
+                <p class="change positive">+5.0%</p>
+            </div>
+            <div class="card" data-coin="Dogecoin">
+                <img src="dogecoin.png" alt="Dogecoin">
+                <h3>Dogecoin</h3>
+                <p class="price">$0.08</p>
+                <p class="change negative">-3.0%</p>
+            </div>
+            <div class="card" data-coin="Cardano">
+                <img src="cardano.png"Cardano">
+                <h3>Cardano</h3>
+                <p class="price">$1.20</p>
+                <p class="change positive">+1.8%</p>
+            </div>
+        </section>
+        <section class="chart-section">
+            <div class="filters">
+                <button class="filter-btn active" data-period="1D">1D</button>
+                <button class="filter-btn" data-period="1W">1W</button>
+                <button class="filter-btn" data-period="1M">1M</button>
+                <button class="filter-btn" data-period="1Y">1Y</button>
+                <button class="filter-btn" data-period="All">All</button>
+            </div>
+            <div class="chart-container">
+                <canvas id="priceChart"></canvas>
+            </div>
+        </section>
+        <section class="market-table">
+            <h3>Market Table</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Koin</th>
+                        <th>Harga</th>
+                        <th>Volume 24h</th>
+                        <th>Market Cap</th>
+                        <th>Perubahan (%)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bitcoin</td>
+                        <td>$45,000</td>
+                        <td>$25B</td>
+                        <td>$850B</td>
+                        <td class="positive">+2.5%</td>
+                    </tr>
+                    <tr>
+                        <td>Ethereum</td>
+                        <td>$3,000</td>
+                        <td>$15B</td>
+                        <td>$350B</td>
+                        <td class="negative">-1.2%</td>
+                    </tr>
+                    <tr>
+                        <td>Solana</td>
+                        <td>$150</td>
+                        <td>$5B</td>
+                        <td>$50B</td>
+                        <td class="positive">+5.0%</td>
+                    </tr>
+                    <tr>
+                        <td>Dogecoin</td>
+                        <td>$0.08</td>
+                        <td>$2B</td>
+                        <td>$10B</td>
+                        <td class="negative">-3.0%</td>
+                    </tr>
+                    <tr>
+                        <td>Cardano</td>
+                        <td>$1.20</td>
+                        <td>$3B</td>
+                        <td>$40B</td>
+                        <td class="positive">+1.8%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="news-section">
+            <h3>Crypto News</h3>
+            <div class="news-item">
+                <img src="bitcoin.webp" alt="News">
+                <div>
+                    <h4>Bitcoin Hits New High</h4>
+                    <p>Bitcoin reaches $45,000 amid market surge.</p>
+                </div>
+            </div>
+            <div class="news-item">
+                <img src="ethereum.webp" alt="News">
+                <div>
+                    <h4>Ethereum Upgrade</h4>
+                    <p>Ethereum's latest upgrade boosts performance.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
